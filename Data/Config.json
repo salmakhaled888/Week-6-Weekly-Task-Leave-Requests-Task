@@ -1,0 +1,27 @@
+{
+  "Settings": {
+    "logF_BusinessProcessName": "Leave Requests",
+    "RequestsFilePath" : "Data\\LeaveRequests.xlsx",
+    "RequestsSheetName" : "Requests",
+    "ResultsFilePath" : "Data\\Output\\LeaveResults.xlsx",
+    "ResultsSheetName" : "Results",
+    "MailCredentialAsset" : "Credentials",
+    "OrchestratorFolderName" : "Week 6 · Weekly Task: Leave Requests Task"
+  },
+  "Constants": {
+    "MaxRetryNumber": 1,
+    "MaxConsecutiveSystemExceptions": 4,
+    "ExScreenshotsFolderPath": "Exceptions_Screenshots",
+    "LogMessage_GetTransactionData": "Processing Transaction Number: ",
+    "LogMessage_GetTransactionDataError": "Error getting transaction data for Transaction Number: ",
+    "LogMessage_Success": "Transaction Successful.",
+    "LogMessage_BusinessRuleException": "Business rule exception.",
+    "LogMessage_ApplicationException": "System exception.",
+    "ExceptionMessage_ConsecutiveErrors": "The maximum number of consecutive system exceptions was reached. ",
+    "RetryNumberGetTransactionItem": 2,
+    "RetryNumberSetTransactionStatus": 2,
+    "ShouldMarkJobAsFaulted": true,
+    "SMTP_Server" : "smtp.gmail.com",
+    "SMTP_Port" : 587
+  }
+}
