@@ -6,7 +6,8 @@
     "ResultsFilePath" : "Data\\Output\\LeaveResults.xlsx",
     "ResultsSheetName" : "Results",
     "MailCredentialAsset" : "Credentials",
-    "OrchestratorFolderName" : "Week 6 · Weekly Task: Leave Requests Task"
+    "OrchestratorFolderName" : "Week 6 · Weekly Task: Leave Requests Task",
+    "EmailTo" : "salmakhaledas888@gmail.com"
   },
   "Constants": {
     "MaxRetryNumber": 1,
